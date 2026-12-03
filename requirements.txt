@@ -1,0 +1,10 @@
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+
+# Database. MySQL is the only supported store.
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+
+# Optional - only needed for `--render` (JS boards, "Load more", infinite scroll):
+#   pip install playwright && playwright install chromium

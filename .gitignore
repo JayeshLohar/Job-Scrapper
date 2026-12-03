@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+*.sqlite3
+.DS_Store
+
+# Local database credentials - never commit
+.env
+
+# Editor / tool local settings
+.claude/
+.vscode/
